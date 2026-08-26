@@ -1,0 +1,14 @@
+{
+  "name": "Emerging Threat IPs",
+  "indicators": [
+    { "type": "IPv4", "indicator": "203.0.113.10", "created": "2024-01-15T09:41:44.893Z" },
+    { "type": "IPv6", "indicator": "2001:db8::dead:beef", "created": "2024-01-16T10:00:00Z" },
+    { "type": "FileHash-MD5", "indicator": "d41d8cd98f00b204e9800998ecf8427e", "created": "2024-01-17T11:00:00Z" },
+    { "type": "domain", "indicator": "evil-domain.example", "created": "2024-01-18T12:00:00Z" },
+    { "type": "hostname", "indicator": "c2.evil.example", "created": "" },
+    { "type": "URL", "indicator": "http://evil.example/path", "created": "not-a-date" },
+    { "type": "email", "indicator": "scam@example.com", "created": "2024-01-19T00:00:00Z" },
+    { "type": "IPv4", "indicator": "", "created": "2024-01-20T00:00:00Z" },
+    { "type": "UnknownType", "indicator": "ignored", "created": "2024-01-21T00:00:00Z" }
+  ]
+}

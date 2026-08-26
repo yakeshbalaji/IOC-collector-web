@@ -1,0 +1,7 @@
+#
+# URLhaus CSV feed
+# Updated at 2024-02-06 09:00:00 (UTC)
+#
+"1","2024-02-05 14:32:21 UTC","http://malicious.example.tk/payload.bin","online","malware_download","payload","online","none"
+"2","2024-02-05 15:10:00 UTC","https://bad-host.example.com/a,c/gate.php","online","phishing","phish","online","none"
+"3","2024-02-05 16:44:59 UTC","ftp://not-a-web-scheme.example/x","offline","unknown","","offline","connection_error"
